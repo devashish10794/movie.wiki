@@ -1,3 +1,6 @@
+Movies Search Engine is a platform where users can search Actor's/Actress's top movies and their details. It crawls data from "imdb.com" and gets updated after every day.
+
+It uses:
 1. Apache: Apache is the actual web server application that processes and delivers web content to a computer. Apache is the most popular web server online, powering nearly 54% of all websites.
 
 2. MySQL: Every web application, howsoever simple or complicated, requires a database for storing collected data. MySQL, which is open source, is the world’s most popular database management system. It powers everything from hobbyist websites to professional platforms like WordPress. You can learn how to master PHP with this free MySQL database for beginners course.
