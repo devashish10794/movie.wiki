@@ -1,4 +1,4 @@
-Movies Search Engine is a platform where users can search Actor's/Actress's top movies and their details. It crawls data from "imdb.com" and gets updated after every day.
+Movies Search Engine is a platform where users can search Actor's/Actress's top movies and their details. It crawls data from "imdb.com" and gets updated if the search is made after 24 hours from present data in the database.
 
 It uses:
 1. Apache: Apache is the actual web server application that processes and delivers web content to a computer. Apache is the most popular web server online, powering nearly 54% of all websites.
